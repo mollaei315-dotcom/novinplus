@@ -1,5 +1,33 @@
 
 <!DOCTYPE html>
+
+<style>
+.hero-image {
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+}
+.hero-image img {
+  display: block;
+  width: 100%;
+  height: 420px;
+  object-fit: cover;
+  object-position: center;
+}
+@media (max-width: 600px) {
+  .hero-image img {
+    height: 280px;
+  }
+}
+</style>
+
+<!-- این قسمت را دقیقاً بعد از منوی سایت قرار بده -->
+<section class="hero-image">
+  <img src="images/novinplus.jpg"
+       alt="تأسیسات فنی مهندسی نوین پلاس">
+</section>
+
 <html lang="fa" dir="rtl">
 <head>
 <meta charset="UTF-8">
